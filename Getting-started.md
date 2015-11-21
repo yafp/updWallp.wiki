@@ -13,6 +13,7 @@
 ## Manual test
 Run 
 > ./updWallp.sh /path(to/local/image/folder 
+
 once manually to see if the script throws any errors or not.
 
-More informations about ho to use **updWallp** can be found in the [[Usage article|Usage]]
+More informations about ho to use **updWallp** can be found in the [[Usage|Usage]] article
