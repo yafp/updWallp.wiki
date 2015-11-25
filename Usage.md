@@ -1,17 +1,17 @@
 ## updWallp.sh
 This is the main script and comes with 2 modes
-* local mode
-* remote mode
+* local-mode
+* remote-mode
 
-### Local Mode
-Local mode will pick a random picture from a local user supplied folder
+### Local-Mode
+Local-mode will pick a random picture from a local user supplied folder
 
-> ./updWallp.sh /path/to/a/local/image/folder
+> ./updWallp.sh -l /path/to/a/local/image/folder
 
-### Remote Mode
-The remote mode needs internet access to download an art-picture from the Muzei project
+### Remote-Mode
+The remote-mode needs internet access to download an art-picture from the Muzei project
 
-> ./updWallp.sh
+> ./updWallp.sh -r
 
 
 ## updWallpShowOrg.sh
