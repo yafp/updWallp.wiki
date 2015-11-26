@@ -1,3 +1,8 @@
-Right now i have tested updWallp successfully on
 
+## Supported
 * Gnome3 (using: gnome-settings-daemon)
+
+
+## Not yet implemented
+* KDE (missing cli way to set wallpaper)
+* XFCE (missing cli way to set wallpaper)
