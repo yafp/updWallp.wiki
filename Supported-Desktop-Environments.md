@@ -1,3 +1,3 @@
 Right now i have tested updWallp successfully on
 
-* Gnome3
+* Gnome3 (using: gnome-settings-daemon)
