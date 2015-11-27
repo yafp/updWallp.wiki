@@ -1,7 +1,6 @@
 
 ## Supported
 * Gnome
-
 ** Gnome 2 (using: gconftool-2)
 
 ** Gnome 3 (using: gnome-settings-daemon)
