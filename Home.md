@@ -1,5 +1,3 @@
-## About
-
 ![Logo](https://raw.githubusercontent.com/yafp/updWallp/master/img/appIcon_128px.png)
 
 **updWallp** is a small fun project - which should offer an easy way to automatically change the wallpaper on linux desktops. 
