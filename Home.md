@@ -4,7 +4,7 @@
 
 The main problem i had with photos as wallpapers is that they tend to distract - that's why **updWallp** is using some heavy blur and other effects (realized via ImageMagick) to modify the images.
 
-The core-idea is stolen from the famous/lovely/wonderful android project Muzei.
+The core-idea is stolen from the famous/lovely/wonderful android project [Muzei](https://github.com/romannurik/muzei/).
 
 
 ## First steps
